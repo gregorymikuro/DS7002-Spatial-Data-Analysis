@@ -1,7 +1,5 @@
 # DS7002 Spatial Data Analysis (Weeks 1–4)
 
-Practical companion to the single Word portfolio, with simple Python and R notebooks. The ZIP is supplementary evidence, not a replacement for the required Word submission.
-
 ## Run
 
 1. Extract the ZIP and open a terminal in the extracted repository folder.
